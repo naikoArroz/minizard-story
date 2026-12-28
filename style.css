@@ -1,17 +1,59 @@
 * {
   box-sizing: border-box;
 }
+body {
+
+  background-color: #505050;
+  
+}
 
 .intro {
   justify-content: center;
+  flex-direction: column;
+  justify-content: flex-start;
   display: flex;
   min-height: 100vh;
   margin: 0 50px 0 50px;
+  padding: 20px;
   background-color: #212121;
   color: #b3b3b3;
   border-radius: 20px;
+  
 }
 
 .intro h1 {
   text-align: center;
+  font-family:'Courier New', Courier, monospace;
+}
+
+.intro p {
+
+  text-align: left;
+
+}
+
+.startcard {
+
+  background-color: #353535;
+  border-radius: 40px;
+  padding: 8px;
+  margin: 12px;
+  min-height: 25vh;
+  transition: background-color 1s ease;
+
+}
+.startcard:hover {
+
+  background-color: #404040;
+
+}
+
+
+
+.sctext {
+
+  display: flex;
+  justify-content: center;
+  border-radius: 20px;
+
 }
