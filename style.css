@@ -1,11 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
 * {
   box-sizing: border-box;
 }
 body {
 
-  background-color: #505050;
-  
+  display: flex;
+  background-color: #170d1a;
+  margin: 0;
+  justify-content: center;
+
 }
+
+
+
 
 .intro {
   justify-content: center;
@@ -14,16 +22,16 @@ body {
   display: flex;
   min-height: 100vh;
   margin: 0 50px 0 50px;
+  width: 70vw;
   padding: 20px;
-  background-color: #212121;
+  background-color: #2f163581;
   color: #b3b3b3;
-  border-radius: 20px;
   
 }
 
 .intro h1 {
   text-align: center;
-  font-family:'Courier New', Courier, monospace;
+  font-family:'JetBrains', monospace;
 }
 
 .intro p {
@@ -32,28 +40,70 @@ body {
 
 }
 
+.centralize {
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.startcard-title {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #240d21;
+  border: 3px solid #370741;
+  border-radius: 0 4px;
+  height: 5vh;
+  transition: background-color 1s ease, transform 0.8s ease;
+
+}
+
+.startcard-title:hover {
+
+  background-color: #39102b;
+  transform: scale(1.075);
+
+}
+
 .startcard {
 
-  background-color: #353535;
-  border-radius: 40px;
+  background-color: #240d21;
+  border: 3px solid #370741;
+  border-radius: 4px;
   padding: 8px;
+  width: 55vw;
   margin: 12px;
+  margin-top: -3px;
   min-height: 25vh;
-  transition: background-color 1s ease;
+  transition: background-color 1s ease, transform 0.8s ease;
 
 }
 .startcard:hover {
 
-  background-color: #404040;
+  background-color: #30102b;
+  transform: scale(1.03 )
 
 }
 
+.cards-game {
 
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px
+
+}
 
 .sctext {
 
   display: flex;
   justify-content: center;
   border-radius: 20px;
+  line-height: 1.6;
+  max-width: 65ch;
+  font-style: system-ui;
 
 }
