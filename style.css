@@ -58,6 +58,7 @@ body {
   border: 3px solid #370741;
   border-radius: 0 4px;
   height: 5vh;
+  padding: 16px;
   transition: background-color 1s ease, transform 0.8s ease;
 
 }
@@ -92,8 +93,36 @@ body {
 .cards-game {
 
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 16px
+
+}
+
+.card-game {
+
+  background-color: #240d21;
+  padding: 16px;
+  border: 3px solid #370741;
+  border-radius: 4px;
+  flex: 1 1 320px;
+
+}
+
+.cards-art {
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+
+}
+
+.card-art {
+
+  background-color: #240d21;
+  padding: 16px;
+  border: 3px solid #370741;
+  border-radius: 4px;
+  flex: 1 1 320px;
 
 }
 
