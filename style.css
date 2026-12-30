@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
 * {
   box-sizing: border-box;
@@ -276,7 +276,7 @@ body {
   padding: 20px;
   margin-bottom: 50px;
   font-weight: bold;
-  font-family: "Fredoka"; /* oh god this font looks like that ones from the ai generated games in roblox, i wont remove it because it is almost equal to the one i used while making the "mode cards" in the first menu of the game ;P */
+  font-family: "Rubik"; /* oh god this font looks like that ones from the ai generated games in roblox, i wont remove it because it is almost equal to the one i used while making the "mode cards" in the first menu of the game ;P */
 }
 
 .textcard-classic-title {
