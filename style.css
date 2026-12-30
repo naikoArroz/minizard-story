@@ -1,10 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 
 * {
   box-sizing: border-box;
 }
 body {
-
   display: flex;
   background-color: #170d1a;
   margin: 0;
@@ -12,14 +11,13 @@ body {
   transition: background-color 1.5s ease;
   flex-direction: column;
   align-items: center;
-
+  color: #b3b3b3;
 }
 
 #loader {
-
   position: fixed;
   top: 0;
-  left:0;
+  left: 0;
   width: 100%;
   height: 100vh;
   background-color: #30102b;
@@ -27,28 +25,23 @@ body {
   justify-content: center;
   align-items: center;
   z-index: 9999;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
-
+  transition:
+    opacity 0.6s ease,
+    visibility 0.6s ease;
 }
 
 #loader.hide {
-
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  
-
 }
 
 .loader-tbox {
-
   width: 300px;
   text-align: center;
-
 }
 
 .loading-text {
-
   font-size: 80px;
   font-family: "Space Grotesk", monospace;
   color: #b3b3b3;
@@ -56,27 +49,27 @@ body {
   border: 3px solid #370741;
   background-color: #240d21;
   border-radius: 16px;
-  transition: transform 0.8s ease, background-color 1s ease;
-} 
+  transition:
+    transform 0.8s ease,
+    background-color 1s ease;
+}
 
 .loading-text:hover {
-
   transform: scale(1.05) translateY(-6px);
   background: #39102b;
-
 }
 
 .load-dots::after {
-
   content: "";
   display: inline-block;
   width: 2ch;
   text-align: left;
   animation: dots 0.8s steps(4, end) infinite;
-
 }
 
-.section {
+
+
+.behindbox {
   justify-content: center;
   flex-direction: column;
   justify-content: flex-start;
@@ -85,64 +78,60 @@ body {
   margin: 0 50px 0 50px;
   width: 70vw;
   padding: 20px;
-  background-color: #2f163581;
+  background-color: #35241681;
   color: #b3b3b3;
-  
+  border-radius: 0 0 50px 50px;
+  margin-bottom: 10px;
+  padding-bottom: 50px;
 }
 
-.section h1 {
+.behindbox h1 {
   padding: 20px;
-  background-color: #240d21;
-  border: 5px solid #370741;
+  background-color: #382214;
+  border: 5px solid #412107;
   border-radius: 40px;
   text-align: center;
-  font-family:'JetBrains', monospace;
-  transition: background-color 1s ease, transform 0.6s ease;
-
+  font-family: "JetBrains", monospace;
+  transition:
+    background-color 1s ease,
+    transform 0.6s ease;
 }
 
-.section h1:hover {
-
+.behindbox h1:hover {
   transform: scale(1.03);
-  background-color: #39102b
-
+  background-color: #52311d;
 }
 
 .centralize {
-
   display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: center;
   align-items: center;
-
 }
 
 .startcard-title {
-
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #240d21;
-  border: 3px solid #370741;
+  background-color: #382214;
+  border: 3px solid #412107;
   border-radius: 0 4px;
   height: 5vh;
   padding: 16px;
-  transition: background-color 1s ease, transform 0.8s ease;
-
+  transition:
+    background-color 1s ease,
+    transform 0.8s ease;
 }
 
 .startcard-title:hover {
-
-  background-color: #39102b;
+  background-color: #52311d;
   transform: scale(1.075);
-
 }
 
 .startcard {
-  
-  background-color: #240d21;
-  border: 3px solid #370741;
+  background-color: #382214;
+  border: 3px solid #412107;
   border-radius: 4px;
   padding: 8px;
   width: 55vw;
@@ -152,42 +141,38 @@ body {
   align-items: center;
   margin-top: -3px;
   min-height: 25vh;
-  transition: background-color 1s ease, transform 0.8s ease;
-
+  transition:
+    background-color 1s ease,
+    transform 0.8s ease;
 }
 
 .startcard:hover {
-
-  background-color: #30102b;
-  transform: scale(1.03 )
-
+  background-color: #52311d;
+  transform: scale(1.03);
 }
 
 .textcard-desert-title {
-
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #240d21;
-  border: 3px solid #370741;
+  background-color: #382214;
+  border: 3px solid #412107;
   border-radius: 0 4px;
   height: 5vh;
   padding: 16px;
-  transition: background-color 1s ease, transform 0.8s ease;
-
+  transition:
+    background-color 1s ease,
+    transform 0.8s ease;
 }
 
 .textcard-desert-title:hover {
-
-  background-color: #39102b;
+  background-color: #52311d;
   transform: scale(1.075);
-
 }
 
 .textcard-desert {
-  
-  background-color: #240d21;
-  border: 3px solid #370741;
+  background-color: #382214;
+  border: 3px solid #412107;
   border-radius: 4px;
   padding: 8px;
   width: 55vw;
@@ -197,82 +182,76 @@ body {
   align-items: center;
   margin-top: -3px;
   min-height: 25vh;
-  transition: background-color 1s ease, transform 0.8s ease;
-
+  transition:
+    background-color 1s ease,
+    transform 0.8s ease;
 }
 
 .textcard-desert:hover {
-
-  background-color: #30102b;
-  transform: scale(1.03 )
-
+  background-color: #52311d;
+  transform: scale(1.03);
 }
 
 .cards-game {
-
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px
-
+  gap: 16px;
 }
 
 .card-game {
-
   background-color: #240d21;
   padding: 16px;
   border: 3px solid #370741;
   border-radius: 4px;
   flex: 1 1 320px;
-
 }
 
 .cards-art {
-
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
-
 }
 
 .card-art {
-
   background-color: #240d21;
   padding: 16px;
   border: 3px solid #370741;
   border-radius: 4px;
   flex: 1 1 320px;
-
 }
 
 .sctext {
-
   display: flex;
   justify-content: center;
   border-radius: 20px;
   line-height: 1.6;
   max-width: 65ch;
   font-style: system-ui;
-
 }
 
 .spawn {
-
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
 }
 
 .spawn.active {
-
   opacity: 1;
-  transform: translateY(0)
-
+  transform: translateY(0);
 }
 
 @keyframes dots {
-  0%, 20% {content: ".";}
-  50% {content: "..";}
-  75%, 100% {content: "...";}
-
+  0%,
+  20% {
+    content: ".";
+  }
+  50% {
+    content: "..";
+  }
+  75%,
+  100% {
+    content: "...";
+  }
 }
