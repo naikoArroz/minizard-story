@@ -5,7 +5,7 @@
 }
 body {
   display: flex;
-  background-color: #170d1a;
+  background-color: #c5a448;
   margin: 0;
   justify-content: center;
   transition: background-color 1.5s ease;
@@ -98,6 +98,7 @@ body {
 }
 
 .behindbox h1:hover {
+
   transform: scale(1.03);
   background-color: #52311d;
 }
@@ -241,6 +242,23 @@ body {
   opacity: 1;
   transform: translateY(0);
 }
+
+.classic-box {
+  justify-content: center;
+  flex-direction: column;
+  justify-content: flex-start;
+  display: flex;
+  min-height: 100vh;
+  margin: 0 50px 0 50px;
+  width: 70vw;
+  padding: 20px;
+  background-color: #2f163581;
+  color: #b3b3b3;
+  border-radius: 80px;
+  margin-top: 50px;
+  padding: 20px;
+}
+
 
 @keyframes dots {
   0%,
