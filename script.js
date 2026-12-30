@@ -80,7 +80,7 @@ const observer_ = new IntersectionObserver((entrys) => {
 
 }, {
 
-    threshold: 0.5
+    threshold: 0.3
 
 })
 
