@@ -9,6 +9,31 @@ title.addEventListener("click", () => {
 
 })
 
+const observer = new IntersectionObserver((entrys) => {
+
+    entrys.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add('active')
+            observer.unobserve(entry.target)
+
+        }
+
+    })
+
+}, {
+
+    threshold: 0.2
+
+})
+
+document.querySelectorAll('.spawn').forEach((element) => {
+
+    observer.observe(element)
+
+})
+
 /*msccontrol.addEventListener("click", () => {
 
     let used = false
@@ -37,3 +62,26 @@ window.addEventListener("load", () => {
     }, 2500);
 
 })
+
+const sections = document.querySelectorAll('.section')
+
+const observer_ = new IntersectionObserver((entrys) => {
+
+    entrys.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            const newcolor = entry.target.getAttribute('data-bg')
+            document.body.style.backgroundColor = newcolor
+
+        }
+
+    })
+
+}, {
+
+    threshold: 0.5
+
+})
+
+sections.forEach(section => observer_.observe(section))
