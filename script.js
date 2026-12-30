@@ -1,7 +1,15 @@
 const mscplayer = document.getElementById("musicplayer")
 const msccontrol = document.getElementById("msccontrol")
 
-msccontrol.addEventListener("click", () => {
+const title = document.getElementById("big-title")
+
+title.addEventListener("click", () => {
+
+    title.textContent = "The Story of Minizard ;P"
+
+})
+
+/*msccontrol.addEventListener("click", () => {
 
     let used = false
 
@@ -18,7 +26,7 @@ msccontrol.addEventListener("click", () => {
     }
     
 
-})
+}) */
 
 window.addEventListener("load", () => {
 

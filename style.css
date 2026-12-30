@@ -145,6 +145,9 @@ body {
   padding: 8px;
   width: 55vw;
   margin: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   margin-top: -3px;
   min-height: 25vh;
   transition: background-color 1s ease, transform 0.8s ease;
@@ -152,6 +155,51 @@ body {
 }
 
 .startcard:hover {
+
+  background-color: #30102b;
+  transform: scale(1.03 )
+
+}
+
+.textcard-title {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #240d21;
+  border: 3px solid #370741;
+  border-radius: 0 4px;
+  height: 5vh;
+  padding: 16px;
+  transition: background-color 1s ease, transform 0.8s ease;
+
+}
+
+.textcard-title:hover {
+
+  background-color: #39102b;
+  transform: scale(1.075);
+
+}
+
+.textcard {
+  
+  background-color: #240d21;
+  border: 3px solid #370741;
+  border-radius: 4px;
+  padding: 8px;
+  width: 55vw;
+  margin: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -3px;
+  min-height: 25vh;
+  transition: background-color 1s ease, transform 0.8s ease;
+
+}
+
+.textcard:hover {
 
   background-color: #30102b;
   transform: scale(1.03 )
@@ -204,6 +252,7 @@ body {
   font-style: system-ui;
 
 }
+
 
 @keyframes dots {
   0%, 20% {content: ".";}
