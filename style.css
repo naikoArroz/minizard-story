@@ -198,26 +198,61 @@ body {
 }
 
 .card-game {
-  background-color: #240d21;
+  background-color: #c8c6f2;
   padding: 16px;
-  border: 3px solid #370741;
+  border: 3px solid #5c5b7c;
   border-radius: 4px;
   flex: 1 1 320px;
 }
 
 .cards-art {
+  margin-top: 40px;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
 .card-art {
-  background-color: #240d21;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+  background-color: #c8c6f2;
   padding: 16px;
-  border: 3px solid #370741;
-  border-radius: 4px;
+  border: 3px solid #5c5b7c;
+  border-radius: 20px;
   flex: 1 1 320px;
+  transition: background-color 0.8s ease, transform 1s ease;
 }
+
+.card-art h3 {
+
+  border-radius: 40px;
+  border: 3px solid #5c5b7c;
+  background-color: #afadd8;
+
+}
+
+.card-art img{
+
+  border: 5px solid #5c5b7c;
+  border-radius: 10px;
+  image-rendering: pixelated;
+  width: 75%;
+  height: auto;
+  display: block;
+
+}
+
+.card-art:hover {
+
+  transform: scale(1.05);
+  background-color: #e5e3ff;
+
+}
+
 
 .sctext {
   display: flex;
