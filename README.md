@@ -12,7 +12,7 @@ You can run the project in this link:
 
 gif of the project working ;P
 
-![gif of me scrolling the site](gif-minizard-story.gif)
+![gif of me scrolling the site](minizard-story.gif)
 
 
 DISCLAIMER: the "unknown" editor in the editors section on hackatime is only there bcuz i tried some commands with hackatime using the CMD cuz my hackatime wasnt sending the heartbeats (the problem was that my pc time was wrong lol), so 4 minutes of the project arent valid.
