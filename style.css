@@ -203,7 +203,7 @@ body {
   border: 3px solid #5c5b7c;
   border-radius: 4px;
   flex: 1 1 320px;
-}
+} /* i didnt use it bcuz i didnt think it was necessary, i was going to add a card that had the link to the game at first, but i gave up lol */
 
 .cards-art {
   margin-top: 40px;
