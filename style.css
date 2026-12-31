@@ -224,11 +224,13 @@ body {
   border: 3px solid #5c5b7c;
   border-radius: 20px;
   flex: 1 1 320px;
+  margin-bottom: 20px;
   transition: background-color 0.8s ease, transform 1s ease;
 }
 
 .card-art h3 {
 
+  padding: 5px;
   border-radius: 40px;
   border: 3px solid #5c5b7c;
   background-color: #afadd8;
@@ -309,9 +311,10 @@ body {
   border-radius: 80px;
   margin-top: 50px;
   padding: 20px;
+  padding-bottom: 50px;
   margin-bottom: 50px;
   font-weight: bold;
-  font-family: "Rubik"; /* oh god this font looks like that ones from the ai generated games in roblox, i wont remove it because it is almost equal to the one i used while making the "mode cards" in the first menu of the game ;P */
+  font-family: "Rubik"; /* this one is better than the other ;P */
 }
 
 .textcard-classic-title {
@@ -353,6 +356,34 @@ body {
 .textcard-classic:hover {
   background-color: #e5e3ff;
   transform: scale(1.03);
+}
+
+#msccontrol {
+
+  border-radius: 30px;
+  font-size: 50px;
+  font-family: "Rubik";
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #c8c6f2;
+  border: 6px solid #5c5b7c;
+  transition:
+    background-color 1s ease,
+    transform 0.8s ease;
+
+}
+
+#msccontrol:hover {
+
+  background-color: #e5e3ff;
+  transform: scale(1.05);
+
+}
+
+#msccontrol:active {
+
+  transform: scale(0.97)
+
 }
 
 @keyframes dots {

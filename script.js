@@ -24,7 +24,7 @@ const observer = new IntersectionObserver((entrys) => {
 
 }, {
 
-    threshold: 0.2
+    threshold: 0.05
 
 })
 
@@ -34,7 +34,7 @@ document.querySelectorAll('.spawn').forEach((element) => {
 
 })
 
-/*msccontrol.addEventListener("click", () => {
+msccontrol.addEventListener("click", () => {
 
     let used = false
 
@@ -51,7 +51,7 @@ document.querySelectorAll('.spawn').forEach((element) => {
     }
     
 
-}) */
+}) 
 
 window.addEventListener("load", () => {
 
@@ -80,7 +80,7 @@ const observer_ = new IntersectionObserver((entrys) => {
 
 }, {
 
-    threshold: 0.3
+    threshold: 0.1
 
 })
 
