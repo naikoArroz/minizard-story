@@ -462,6 +462,13 @@ body {
     transform 0.8s ease;
 }
 
+.textcard-neo a, a:visited {
+
+  margin-bottom: 8px;
+  color: #4e4e4e
+
+}
+
 .textcard-neo:hover {
   background-color: #c4c4c4;
   transform: scale(1.03);
